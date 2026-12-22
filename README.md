@@ -1,16 +1,60 @@
-# React + Vite
+Personal Finance Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive web application for recording and managing everyday expenses.
 
-Currently, two official plugins are available:
+Problem
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Tracking daily spending manually can make it difficult to understand expenses and monitor totals. This application provides a simple interface for recording transactions and reviewing spending.
 
-## React Compiler
+Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Add and delete expenses.
+- Assign categories to transactions.
+- Search expenses by description or category.
+- Filter expenses by category.
+- Calculate total recorded expenses.
+- Persist data using browser local storage.
+- Responsive layout for desktop and mobile screens.
 
-## Expanding the ESLint configuration
+Technologies
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- JavaScript
+- CSS
+- Vite
+- Browser Local Storage
+- Git and GitHub
+
+Live Demo
+
+https://personal-finance-tracker-3q9d4fix5-destinys-projects-92f3165c.vercel.app/
+
+Source Code
+
+https://github.com/S0NOFGOD/personal-finance-tracker.git
+
+Run Locally
+
+1. Install Node.js and npm.
+2. Clone this repository.
+3. Open the project directory in your terminal.
+4. Run "npm install".
+5. Run "npm run dev".
+6. Open the local URL displayed in the terminal.
+
+Production Build
+
+Run "npm run build" to generate the production files in the "dist" directory.
+
+Current Limitations
+
+- Data is stored locally in the browser and is not synchronised between devices.
+- There is no user authentication or server-side database.
+- The application is intended for demonstration and does not provide financial advice.
+
+Future Improvements
+
+- Monthly spending summaries and charts.
+- Expense editing and date selection.
+- Automated tests.
+- Backend API and database integration.
